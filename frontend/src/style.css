@@ -1,0 +1,522 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    15px/1.55 Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  color: #19253c;
+  background: #f6f7fb;
+}
+a {
+  color: #454eb3;
+  text-decoration: none;
+}
+button {
+  cursor: pointer;
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+h1 {
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  margin-bottom: 16px;
+}
+h2 {
+  letter-spacing: -0.035em;
+}
+small,
+.eyebrow {
+  font-size: 12px;
+  color: #63718b;
+}
+.eyebrow,
+.hero small,
+.shell aside > small {
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 750;
+  letter-spacing: -0.05em;
+}
+.logo i,
+.identity i {
+  display: grid;
+  place-items: center;
+  background: #8586f3;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 11px;
+  font-style: normal;
+}
+.auth {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  min-height: 100vh;
+}
+.auth aside,
+.shell > aside {
+  background: #18223a;
+  color: white;
+}
+.auth aside {
+  padding: 6vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+.auth aside h1 {
+  font-size: clamp(38px, 5vw, 76px);
+  max-width: 550px;
+  margin: 18px 0;
+  color: white;
+}
+.auth aside p {
+  color: #c0c9dd;
+  max-width: 29em;
+}
+.auth aside small,
+.auth aside .eyebrow {
+  color: #afbce2;
+}
+.auth main {
+  display: grid;
+  place-items: center;
+  background: #fff;
+  padding: 40px 24px;
+}
+.auth main section {
+  width: min(100%, 395px);
+}
+.auth main h1 {
+  margin-top: 12px;
+}
+.auth main p,
+.record p,
+.device,
+.ant-card p {
+  color: #57657e;
+}
+.authlinks,
+.actions,
+.heading,
+.live header,
+.live label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.authlinks {
+  justify-content: space-between;
+  margin-top: 22px;
+}
+.wave {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 30px 0;
+}
+.wave b {
+  width: 4px;
+  border-radius: 4px;
+  background: #aaaaff;
+}
+.shell {
+  display: flex;
+  min-height: 100vh;
+}
+.shell > aside {
+  width: 218px;
+  flex: none;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 16px;
+}
+.shell aside .logo {
+  padding: 0 9px;
+}
+.shell aside > small {
+  margin: 50px 12px 12px;
+  color: #98a8c6;
+}
+.shell aside a,
+.shell aside button {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #c0cbdf;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: 2px 0;
+}
+.shell aside a.active {
+  color: white;
+  background: #384464;
+}
+.shell aside button {
+  margin-top: auto;
+  background: none;
+  border: 0;
+}
+.workspace {
+  min-width: 0;
+  flex: 1;
+}
+.workspace > header,
+.live header {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid #e2e6ef;
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(18px, 4vw, 60px);
+  gap: 14px;
+}
+.workspace header > button {
+  display: none;
+}
+.identity {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+}
+.identity i {
+  width: 30px;
+  height: 30px;
+  color: #4a50a9;
+  background: #eeedff;
+}
+.workspace main {
+  max-width: 1500px;
+  margin: auto;
+  padding: 36px clamp(16px, 3.7vw, 56px);
+}
+.heading {
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.heading h1 {
+  margin: 7px 0 0;
+}
+.hero {
+  border-radius: 18px;
+  background: linear-gradient(105deg, #323d84, #5157ab);
+  color: white;
+  padding: 30px 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  gap: 22px;
+}
+.hero small {
+  color: #d2d9ff;
+}
+.hero h2 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+.hero p {
+  color: #eef0ff;
+}
+.hero .wave {
+  flex-shrink: 0;
+  transform: rotate(-6deg);
+  opacity: 0.75;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+.metrics > div,
+.ant-card {
+  background: white;
+  border: 1px solid #dfe4ed !important;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px #27335306;
+}
+.metrics > div {
+  padding: 20px;
+}
+.metrics svg {
+  color: #686cc2;
+  width: 18px;
+}
+.metrics strong,
+.metrics small {
+  display: block;
+}
+.metrics strong {
+  font-size: 19px;
+  letter-spacing: -0.025em;
+}
+.hrmetrics {
+  grid-template-columns: repeat(4, 1fr);
+}
+.hrmetrics strong {
+  font-size: 32px;
+}
+.split,
+.charts,
+.settingsgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.charts,
+.settingsgrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ant-card {
+  margin-bottom: 18px;
+}
+.ant-card .ant-card-head {
+  min-height: 55px;
+}
+.ant-alert {
+  margin: 12px 0;
+}
+.actions {
+  margin: 14px 0;
+}
+.ant-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.narrow {
+  max-width: 850px;
+}
+ol {
+  padding-left: 20px;
+}
+li {
+  margin: 7px 0;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.filters > .ant-input-search,
+.filters > .ant-input {
+  width: 210px;
+}
+.filters .ant-select {
+  min-width: 145px;
+}
+.settingsgrid .ant-input-number {
+  width: 100%;
+}
+.bar {
+  margin-bottom: 16px;
+}
+.bar div {
+  display: flex;
+  justify-content: space-between;
+}
+.bar span,
+.bar i {
+  display: block;
+  height: 7px;
+  background: #f0f1f7;
+  border-radius: 10px;
+}
+.center {
+  min-height: 100vh;
+  max-width: 780px;
+  margin: auto;
+  display: grid;
+  align-content: center;
+  padding: 28px;
+}
+.center h1 {
+  margin-top: 26px;
+}
+.device {
+  padding: 16px;
+  border-radius: 12px;
+  background: #f2f4fa;
+  margin: 15px 0;
+}
+.device > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.device video {
+  width: 100%;
+  max-height: 175px;
+  background: #19253c;
+  border-radius: 10px;
+  margin: 10px 0;
+  object-fit: contain;
+}
+.live {
+  min-height: 100vh;
+  background: #fff;
+}
+.live header {
+  justify-content: space-between;
+}
+.live main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 32px;
+}
+.livegrid {
+  display: grid;
+  grid-template-columns: 1fr 205px;
+  gap: 36px;
+}
+.question {
+  padding: 32px 0;
+}
+.question h1 {
+  margin: 12px 0 16px;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.25;
+}
+.record {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 12px 0 24px;
+}
+.record p {
+  margin: 0;
+}
+.mic.ant-btn {
+  width: 64px;
+  height: 64px;
+  border: 0;
+  border-radius: 50%;
+  color: white;
+  background: #5155ba;
+}
+.mic.on {
+  background: #b43f55;
+}
+.live label {
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.preserve {
+  white-space: pre-wrap;
+}
+.ant-tag svg {
+  vertical-align: middle;
+}
+.ant-card-head-title {
+  white-space: normal !important;
+}
+.ant-result-icon svg {
+  color: #439481;
+}
+.ant-btn-primary {
+  box-shadow: none !important;
+}
+@media (max-width: 900px) {
+  .shell > aside {
+    width: 175px;
+  }
+  .charts,
+  .settingsgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero .wave {
+    display: none;
+  }
+  .livegrid {
+    grid-template-columns: 1fr 150px;
+    gap: 15px;
+  }
+}
+@media (max-width: 700px) {
+  .auth {
+    display: block;
+  }
+  .auth aside {
+    padding: 20px;
+  }
+  .auth aside > div:nth-child(2),
+  .auth aside > small {
+    display: none;
+  }
+  .shell > aside {
+    display: none;
+  }
+  .shell.open > aside {
+    display: flex;
+    position: fixed;
+    z-index: 10;
+    top: 70px;
+    bottom: 0;
+    height: auto;
+    width: 215px;
+  }
+  .workspace header > button {
+    display: grid;
+    border: 0;
+    background: none;
+  }
+  .split,
+  .charts,
+  .settingsgrid {
+    grid-template-columns: 1fr;
+  }
+  .metrics,
+  .hrmetrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .livegrid {
+    display: flex;
+    flex-direction: column;
+  }
+  .live header {
+    height: auto;
+    min-height: 68px;
+    flex-wrap: wrap;
+  }
+  .live main {
+    padding: 18px;
+  }
+  .hero {
+    padding: 22px;
+  }
+  .identity {
+    max-width: 50%;
+    overflow: hidden;
+  }
+  .auth main {
+    padding-top: 35px;
+  }
+}
